@@ -1,0 +1,20 @@
+# Targets Python 3.10, 3.11, or 3.12. See README "Running locally without
+# Docker" section for a full explanation of why: no single numpy/scipy
+# version combination has prebuilt wheels for both very old (3.9) and very
+# new (3.13+/3.14) Python simultaneously, so version ranges alone can't make
+# this "just work" on every Python - the venv MUST be created with an
+# explicit python3.10/3.11/3.12 binary, not a bare `python3`.
+fastapi>=0.110,<0.116
+uvicorn[standard]>=0.29,<0.35
+sqlalchemy>=2.0,<2.1
+pydantic>=2.6,<2.10
+python-multipart>=0.0.9,<0.1
+pandas>=2.1,<2.2.3
+numpy>=1.26,<2.0
+scikit-learn>=1.3,<1.6
+scipy>=1.11,<1.14
+networkx>=3.1,<3.3
+pyarrow>=15.0,<18.0
+httpx>=0.27,<0.29
+pytest>=8.0,<9.0
+psycopg2-binary>=2.9,<3.0
