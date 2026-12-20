@@ -247,6 +247,11 @@ docker-compose up --build
 - Backend API: http://localhost:8000
 - API docs (Swagger): http://localhost:8000/docs
 
+The repository also includes a root [`Dockerfile`](Dockerfile) for platforms
+that expect the Docker build context and Dockerfile at the repository root.
+The Docker image runs only the FastAPI backend; use `docker-compose.yml` to
+run the backend together with PostgreSQL and the frontend.
+
 The first time you open the frontend, go to **Upload / Generate** and click
 **"Generate & Analyze Demo Data"** -- this runs the entire pipeline end-to-end
 on synthetic data with injected fraud rings and a concentrated recent burst,

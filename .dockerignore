@@ -1,0 +1,9 @@
+.git
+.github
+.pytest_cache
+__pycache__
+*.pyc
+*.db
+frontend
+AI_Risk_Sentinel_Alternative_Datasets
+AI_Risk_Sentinel_Research_Report.pdf
