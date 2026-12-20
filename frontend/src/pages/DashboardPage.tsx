@@ -4,7 +4,7 @@ import { AlertTriangle, ArrowRight } from "lucide-react";
 import { Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from "recharts";
 import { useDataset } from "../lib/DatasetContext";
 import { getExposure, listSpikes, listTransactions } from "../lib/api";
-import { Card, CardHeader, StatTile, EmptyState, LoadingRows } from "../components/ui";
+import { Card, CardHeader, StatTile, LoadingRows } from "../components/ui";
 
 const BAND_COLORS: Record<string, string> = { LOW: "#2dd4bf", MEDIUM: "#fbbf24", HIGH: "#fb923c", CRITICAL: "#f87171" };
 
